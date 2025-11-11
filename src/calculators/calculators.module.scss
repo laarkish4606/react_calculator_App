@@ -1,0 +1,95 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  font-family: "Poppins", sans-serif;
+}
+
+.container_calculator {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+  text-align: center;
+  width: 300px;
+  height: 90vh;
+  
+   input{
+    padding: 15px;
+    border-radius: 5px;
+    width: 100%;
+    outline: none;
+    border: 1px solid black;
+    font-size: 2rem;
+    font-weight: 500;
+
+   }
+   h3{
+    font-size: 27px;
+    text-transform: capitalize;
+
+   }
+   h5{
+    font-size: 15px;
+    margin-right: 4rem;
+   }
+   .btn_row{
+   
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  
+    
+   }
+    .reset{
+  
+    background-color: black;
+    color: white;
+    font-size: 1.6rem;
+    padding: 5px;
+    margin: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    text-transform: capitalize;
+    
+  
+   }
+   .equal{
+      padding: 5px;
+       margin: 5px;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       width: 40px;
+       margin-left: 17px;
+       background-color: black;
+       color:white;
+       font-weight: bolder;
+       border-radius: 5px;
+        font-size: 1.6rem;
+   }
+   
+   .Calculator_icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    button{
+      padding: 10px;
+       margin: 5px;
+       background-color: black;
+       color: white;
+       font-weight: bolder;
+       border-radius: 5px;
+       .icon{
+        font-size: 1.4rem;
+       }
+    }
+   }
+  
+}
